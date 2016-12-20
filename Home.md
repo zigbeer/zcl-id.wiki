@@ -1,23 +1,3 @@
-# zcl-id
-An utility for getting ZCL identifiers defined by ZigBee Cluster Library.  
-
-[![Travis branch](https://img.shields.io/travis/zigbeer/zcl-id/master.svg?maxAge=2592000)](https://travis-ci.org/zigbeer/zcl-id)
-[![npm](https://img.shields.io/npm/v/zcl-id.svg?maxAge=2592000)](https://www.npmjs.com/package/zcl-id)
-[![npm](https://img.shields.io/npm/l/zcl-id.svg?maxAge=2592000)](https://www.npmjs.com/package/zcl-id)
-
-<br />
-
-## Table of Contents  
-
-1. [Overview](#Overview)  
-2. [Installation](#Installation)  
-3. [Usage](#Usage)  
-4. [APIs](#APIs)  
-5. [Table of Identifiers](#Table)  
-6. [Contributors](#Contributors)  
-
-<br />
-
 <a name="Overview"></a>
 ## 1. Overview  
 
@@ -94,18 +74,6 @@ zclId.dataType('no_such_status');                   // undefined
 <a name="APIs"></a>
 ## 4. APIs  
 
-* [.profile()](#API_profile)  
-* [.cluster()](#API_cluster)  
-* [.device()](#API_device)  
-* [.foundation()](#API_foundation)  
-* [.functional()](#API_functional)  
-* [.getCmdRsp()](#API_getCmdRsp)  
-* [.attr()](#API_attr)  
-* [.attrType()](#API_attrType)  
-* [.dataType()](#API_dataType)  
-* [.status()](#API_status)  
-
-*************************************************
 <a name="API_profile"></a>
 ### .profile(profId)
 
