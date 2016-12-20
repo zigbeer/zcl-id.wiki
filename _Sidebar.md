@@ -14,3 +14,4 @@
 - [.status()](#API_status)  
   
 **[5. Identifiers](#Table)**  
+**[6. Contributors](#Contributors)**  
