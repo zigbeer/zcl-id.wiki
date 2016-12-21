@@ -4,11 +4,13 @@
 **zcl-id** is a dictionary of identifiers defined by [_ZigBee Cluster Library Specification_](https://github.com/zigbeer/documents/blob/master/zcl-id/ZIGBEE_CLUSTER_LIBRARY_SPECIFICATION.pdf).  
 
 <a name="Installation"></a>
+<br />
 ## 2. Installation  
 
 > $ npm install zcl-id --save
 
 <a name="Usage"></a>
+<br />
 ## 3. Usage  
 
 **zcl-id** provides you with APIs to get the key-value pairs of ZCL identifiers, i.e. profile, cluster, foundation and functional command, attribute and attribute data type. Each method returns an item with properties of `'key'` and `'value'` to show you the identifier in string and in number, respectively.  
@@ -69,12 +71,12 @@ zclId.dataType('invalidField').value;               // 133
 zclId.dataType('no_such_status');                   // undefined
 ```
   
-<br />
-
 <a name="APIs"></a>
+<br />
 ## 4. APIs  
 
 <a name="API_profile"></a>
+<br />
 ### .profile(profId)
 
 Returns the profile identifier.  
@@ -96,8 +98,9 @@ zclId.profile(260);                 // { key: 'HA', value: 260 }
 zclId.profile('no_such_profile');   // undefined
 ```
   
-*************************************************
 <a name="API_cluster"></a>
+<br />
+*************************************************
 ### .cluster(cId)
 
 Returns the cluster identifier.  
@@ -119,8 +122,9 @@ zclId.cluster(9);                   // { key: 'genAlarms', value: 9 }
 zclId.cluster('no_such_cluster');   // undefined
 ```
   
-*************************************************
 <a name="API_device"></a>
+<br />
+*************************************************
 ### .device(profId, devId)
 
 Returns the device identifier under the specified profile.  
@@ -144,8 +148,9 @@ zclId.device('no_such_profile', 12);   // undefined
 zclId.device('HA', 'no_such_device');  // undefined
 ```
   
-*************************************************
 <a name="API_foundation"></a>
+<br />
+*************************************************
 ### .foundation(cmdId)
 
 Returns the foundation command identifier.  
@@ -167,8 +172,9 @@ zclId.foundation(2);                // { key: 'write', value: 2 }
 zclId.foundation('invalid_cmd');    // undefined
 ```
   
-*************************************************
 <a name="API_functional"></a>
+<br />
+*************************************************
 ### .functional(cId, cmdId)
 
 Returns the functional command identifier under the specified cluster.  
@@ -192,8 +198,9 @@ zclId.functional('no_such_cluster', 'resetFactDefault');    // undefined
 zclId.functional('genBasic', 'invalid_cmd');                // undefined
 ```
   
-*************************************************
 <a name="API_getCmdRsp"></a>
+<br />
+*************************************************
 ### .getCmdRsp(cId, rspId)
 
 Returns the identifier of functional command response under the specified cluster.  
@@ -217,8 +224,9 @@ zclId.getCmdRsp('no_such_cluster', 'alarm');    // undefined
 zclId.getCmdRsp('genAlarms', 'invalid_cmd');    // undefined
 ```
   
-*************************************************
 <a name="API_attr"></a>
+<br />
+*************************************************
 ### .attr(cId, attrId)
 
 Returns the attribute identifier under the specified cluster.  
@@ -242,8 +250,9 @@ zclId.attr('no_such_cluster', 'hwVersion'); // undefined
 zclId.attr('genBasic', 'no_such_attr');     // undefined
 ```
   
-*************************************************
 <a name="API_attrType"></a>
+<br />
+*************************************************
 ### .attrType(cId, attrId)
 
 Returns the attribute data type identifier under the specified cluster.  
@@ -267,8 +276,9 @@ zclId.attrType('no_such_cluster', 'appVersion');    // undefined
 zclId.attrType('genBasic', 'no_such_attr');         // undefined
 ```
   
-*************************************************
 <a name="API_dataType"></a>
+<br />
+*************************************************
 ### .dataType(type)
 
 Returns the data type identifier.  
@@ -290,8 +300,9 @@ zclId.dataType(33);                     // { key: 'uint16', value: 33 }
 zclId.dataType('invalid_data_type');    // undefined
 ```
   
-*************************************************
 <a name="API_status"></a>
+<br />
+*************************************************
 ### .status(status)
 
 Returns the status identifier.  
@@ -313,8 +324,9 @@ zclId.status(133);                      // { key: 'invalidField', value: 133 }
 zclId.status('invalid_status');         // undefined
 ```
   
-*************************************************
 <a name="Table"></a>
+<br />
+*************************************************
 ## 5. Table of Identifiers  
 
 * Profile  
@@ -575,9 +587,8 @@ zclId.status('invalid_status');         // undefined
 }
 ```
 
-<br />
-
 <a name="Contributors"></a>
+<br />
 ## 6. Contributors  
 
 * [Simen Li](https://www.npmjs.com/~simenkid)  
