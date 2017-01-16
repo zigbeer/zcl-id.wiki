@@ -313,7 +313,31 @@ Returns the status identifier.
 
 **Returns:**  
 
-* (_Array_ | _Undefined_): Returns an array with each element in the shape of `{ attrId: 2, dataType: 41 }`, otherwise returns `undefined` if not found.  
+* (_Object_ | _Undefined_): Returns an item of `{ key: 'sampleId', value: 1234 }`, otherwise returns `undefined` if not found.  
+
+**Examples:**  
+
+```js
+zclId.status('invalidField');           // { key: 'invalidField', value: 133 }
+zclId.status('133');                    // { key: 'invalidField', value: 133 }
+zclId.status(133);                      // { key: 'invalidField', value: 133 }
+zclId.status('invalid_status');         // undefined
+```
+  
+<a name="API_attrList"></a>
+<br />
+*************************************************
+### .attrList(cId)
+
+Returns all possible attributes within a cluster.  
+
+**Arguments:**  
+
+1. `cId` (_String_ | _Number_): Status, which can be given with a string or a number. A numbered string like '128' will be recognized as a number 128.  
+
+**Returns:**  
+
+* (_Array_ | _Undefined_): Returns an array with each element in the shape of `{ attrId: 2, dataType: 41 }`, otherwise returns `undefined` if not found. 
 
 **Examples:**  
 
@@ -332,6 +356,7 @@ zclId.attrList('genDeviceTempCfg');
 */
 
 zclId.attrList(2);
+/*
 [ { attrId: 0, dataType: 41 },
   { attrId: 1, dataType: 41 },
   { attrId: 2, dataType: 41 },
@@ -343,30 +368,8 @@ zclId.attrList(2);
   { attrId: 20, dataType: 34 } ]
 */
 
-```
-  
-<a name="API_attrList"></a>
-<br />
-*************************************************
-### .attrList(cId)
+zclId.attrList('invalid_cluster');  // undefined
 
-Returns all possible attributes within a cluster.  
-
-**Arguments:**  
-
-1. `cId` (_String_ | _Number_): Status, which can be given with a string or a number. A numbered string like '128' will be recognized as a number 128.  
-
-**Returns:**  
-
-* (_Object_ | _Undefined_): Returns an item of `{ key: 'sampleId', value: 1234 }`, otherwise returns `undefined` if not found.  
-
-**Examples:**  
-
-```js
-zclId.status('invalidField');           // { key: 'invalidField', value: 133 }
-zclId.status('133');                    // { key: 'invalidField', value: 133 }
-zclId.status(133);                      // { key: 'invalidField', value: 133 }
-zclId.status('invalid_status');         // undefined
 ```
 
 
