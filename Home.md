@@ -309,7 +309,52 @@ Returns the status identifier.
 
 **Arguments:**  
 
-1. `status` (_String_ | _Number_): Status, which can be given with a string or a number. A numbered string like '128' will be recognized as a number 128.  
+1. `status` (_String_ | _Number_): Cluster id, which can be given with a string or a number. A numbered string like '128' will be recognized as a number 128.  
+
+**Returns:**  
+
+* (_Array_ | _Undefined_): Returns an array with each element in the shape of `{ attrId: 2, dataType: 41 }`, otherwise returns `undefined` if not found.  
+
+**Examples:**  
+
+```js
+zclId.attrList('genDeviceTempCfg');
+/*
+[ { attrId: 0, dataType: 41 },
+  { attrId: 1, dataType: 41 },
+  { attrId: 2, dataType: 41 },
+  { attrId: 3, dataType: 33 },
+  { attrId: 16, dataType: 24 },
+  { attrId: 17, dataType: 41 },
+  { attrId: 18, dataType: 41 },
+  { attrId: 19, dataType: 34 },
+  { attrId: 20, dataType: 34 } ]
+*/
+
+zclId.attrList(2);
+[ { attrId: 0, dataType: 41 },
+  { attrId: 1, dataType: 41 },
+  { attrId: 2, dataType: 41 },
+  { attrId: 3, dataType: 33 },
+  { attrId: 16, dataType: 24 },
+  { attrId: 17, dataType: 41 },
+  { attrId: 18, dataType: 41 },
+  { attrId: 19, dataType: 34 },
+  { attrId: 20, dataType: 34 } ]
+*/
+
+```
+  
+<a name="API_attrList"></a>
+<br />
+*************************************************
+### .attrList(cId)
+
+Returns all possible attributes within a cluster.  
+
+**Arguments:**  
+
+1. `cId` (_String_ | _Number_): Status, which can be given with a string or a number. A numbered string like '128' will be recognized as a number 128.  
 
 **Returns:**  
 
@@ -323,7 +368,8 @@ zclId.status('133');                    // { key: 'invalidField', value: 133 }
 zclId.status(133);                      // { key: 'invalidField', value: 133 }
 zclId.status('invalid_status');         // undefined
 ```
-  
+
+
 <a name="Table"></a>
 <br />
 *************************************************
