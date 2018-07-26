@@ -474,6 +474,9 @@ zclId.attrList('invalid_cluster');  // undefined
     "genApplianceCtrl": 27,
     "genPollCtrl": 32,
     "genGreenPowerProxy": 33,
+    "mobileDeviceCfg": 34,
+    "neighborCleaning": 35,
+    "nearestGateway": 36,
     "closuresShadeCfg": 256,
     "closuresDoorLock": 257,
     "closuresWindowCovering": 258,
@@ -515,6 +518,8 @@ zclId.attrList('invalid_cluster');  // undefined
     "piMultistateValueReg": 1554,
     "piMultistateValueExt": 1555,
     "pi11073ProtocolTunnel": 1556,
+    "piIso7818ProtocolTunnel": 1557,
+    "piRetailTunnel": 1559,
     "sePrice": 1792,
     "seDrlc": 1793,
     "seMetering": 1794,
@@ -527,6 +532,9 @@ zclId.attrList('invalid_cluster');  // undefined
     "seEvents": 1801,
     "seMduPairing": 1802,
     "seKeyEstablishment": 2048,
+    "telecommunicationsInformation": 2304,
+    "telecommunicationsVoiceOverZigbee": 2308,
+    "telecommunicationsChatting": 2309,
     "haApplianceIdentification": 2816,
     "haMeterIdentification": 2817,
     "haApplianceEventsAlerts": 2818,
@@ -592,6 +600,7 @@ zclId.attrList('invalid_cluster');  // undefined
     "tod": 224,
     "date": 225,
     "utc": 226,
+    "clusterId": 232,
     "attrId": 233,
     "bacOid": 234,
     "ieeeAddr": 240,
@@ -632,7 +641,12 @@ zclId.attrList('invalid_cluster');  // undefined
     "invalidImage": 150,
     "waitForData": 151,
     "noImageAvailable": 152,
-    "requireMoreImage": 153
+    "requireMoreImage": 153,
+    "notificationPending": 154,
+    "hardwareFailure": 192,
+    "softwareFailure": 193,
+    "calibrationError": 194,
+    "unsupportedCluster": 195
 }
 ```
 
